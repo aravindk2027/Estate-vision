@@ -1,0 +1,7 @@
+{
+  "name": "EstateVision AI",
+  "description": "A high-end real estate platform with AI-powered property analysis, market trends, and admin management for plots and lands.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
